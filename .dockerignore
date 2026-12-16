@@ -1,0 +1,11 @@
+node_modules
+.runtime
+.next
+cache
+data
+_reference
+.git
+.env
+.env.local
+*.log
+site
