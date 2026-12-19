@@ -46,8 +46,8 @@ export async function generateMetadata(): Promise<Metadata> {
       "JQBX alternative",
       "Turntable.fm alternative",
     ],
-    icons: { icon: "/icon.svg", apple: "/icon.svg" },
-    manifest: "/manifest.webmanifest",
+    icons: { icon: "/syncwave/icon.svg", apple: "/syncwave/icon.svg" },
+    manifest: "/syncwave/manifest.webmanifest",
     appleWebApp: { capable: true, title: "Syncwave", statusBarStyle: "black-translucent" },
     openGraph: {
       type: "website",

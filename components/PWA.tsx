@@ -7,7 +7,7 @@ export default function PWA() {
   useEffect(() => {
     // Service workers only work in a secure context (HTTPS or localhost).
     if ("serviceWorker" in navigator && window.isSecureContext) {
-      navigator.serviceWorker.register("/sw.js").catch(() => {});
+      navigator.serviceWorker.register("/syncwave/sw.js").catch(() => {});
     }
   }, []);
   return null;
